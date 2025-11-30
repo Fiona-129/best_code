@@ -1,0 +1,33 @@
+# Keil 编译输出文件
+*.o
+*.obj
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.lnp
+*.sym
+*.crf
+*.htm
+*.sct
+*.tgt
+*.dep
+*.plg
+*.build_log.htm
+*.iex
+*.ll
+
+# Keil 默认输出文件夹
+Objects/
+Listings/
+
+# 临时文件和缓存
+*.bak
+*.tmp
+*.swp
+*~
+
+# 个人配置文件（不同电脑可能不同）
+*.uvoptx
+*.uvguix.*

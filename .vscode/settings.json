@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "can_receive.h": "c",
+        "task_motor.h": "c",
+        "pid.h": "c",
+        "string.h": "c"
+    }
+}
